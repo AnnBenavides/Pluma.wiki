@@ -7,4 +7,5 @@ La pluma se define como P(posx, posy, col, mod, dir), donde:
 * P.col=k con k e K, indica el color con el que pintará la pluma 
 * P.mod e {arriba,abajo}, donde P.mod=abajo comienza pintar el tablero 
 * P.dir e {N, S, E, O} es la dirección hacia donde avanzará la pluma
+
 Al inicial el programa la Pluma parte con la configuración P(1,1,Blanco,arriba,E).
